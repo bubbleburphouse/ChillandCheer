@@ -61,8 +61,8 @@
     /* why us — two bars, products in the middle */
     "Real Juice Slushy": "Slush au vrai jus",
     "Mini Crêpe rolls": "Mini-crêpes roulées",
-    "From refreshing slushies to freshly made mini crêpe rolls, we bring the good stuff straight to your event.":
-      "Des slush rafraîchissants aux mini-crêpes roulées tout juste faites, nous apportons le bonheur directement à votre événement.",
+    "From refreshing slushies made with real juice to freshly made mini crêpe rolls, we bring the good stuff straight to your event.":
+      "Des slush rafraîchissants faits avec du vrai jus aux mini-crêpes roulées tout juste faites, nous apportons le bonheur directement à votre événement.",
     "Great food, good drinks, and one less thing for you to worry about.":
       "De la bonne nourriture, de bonnes boissons, et une chose de moins à gérer pour vous.",
 
