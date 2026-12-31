@@ -224,7 +224,7 @@
     "Get in touch": "Contactez-nous",
     "Let's plan": "Planifions",
     "your pour": "votre service",
-    "Tell us about your event and we'll design a custom, tailored treats bar experience just for you.":
+    "Tell us about your event and we'll design a custom, tailored treat bar experience just for you.":
       "Parlez-nous de votre événement et nous concevrons une expérience de bar à slush sur mesure, rien que pour vous.",
     "Email": "Courriel",
     "Phone": "Téléphone",
