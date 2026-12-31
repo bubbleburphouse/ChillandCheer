@@ -402,8 +402,9 @@ background: var(--cream);
 
    "Mini Crêpe Rolls": moved left from outside the right edge (right -14% to
    3%), the arrow with it (right -8% to 2%), so the label and the arrow stay
-   inside the cream card. the capital R is made with text-transform, for
-   English only, so the French label keeps its own wording and case.
+   inside the cream card; the arrow is then moved a further 10px left. the
+   capital R is made with text-transform, for English only, so the French
+   label keeps its own wording and case.
    ========================================================================== */
 .duo__label--slush {
   top: calc(0.5% - 5px);
@@ -421,7 +422,7 @@ background: var(--cream);
 }
 
 .duo__label--crepe .duo__label-arrow {
-  right: 2%;
+  right: calc(2% + 10px);
 }
 
 html[lang="en"] .duo__label--crepe {
