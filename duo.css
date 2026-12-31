@@ -502,9 +502,10 @@ html[lang="en"] .duo__label--crepe {
    picture has more empty canvas than the crepe picture, so it is drawn 17%
    wider (11% left the slush cart small, 28% left the crepe cart small, so the
    middle value matches the two carts). both pictures take the row width
-   between the gutters. the slush picture is nudged down a little (a share of
-   its own width), so its front wheels rest on the same line as the crepe bar
-   wheels.
+   between the gutters. the slush picture is NOT nudged down: the bottom
+   edges of the two pictures share one line, so the front wheels of the two
+   bars rest on the same line too (the old extra nudge put the slush wheel
+   lower than the crepe wheel).
    ========================================================================== */
 @media (max-width: 899px) {
   .duo {
@@ -523,7 +524,7 @@ html[lang="en"] .duo__label--crepe {
 
   .duo__bar--left img {
     width: calc(var(--duo-bar-w) * 1.17);
-    transform: translateY(calc(var(--duo-bar-w) * 0.04));
+    transform: none;
   }
 }
 
