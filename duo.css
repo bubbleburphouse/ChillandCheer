@@ -23,9 +23,9 @@ bars can paint in front of the cream column while the column stays in front
    of the purple band):
    0  purple band
    1  cream column above the card
-   2  bars, slogan, copy
+   2  slogan, copy
    3  cream card
-   4  wavy cream tear */
+   4  bars, wavy cream tear */
 
 /* ---------- bars row ---------- */
 .duo__stage {
@@ -54,9 +54,11 @@ at the same height on the bars whatever size the bar pictures are */
   pointer-events: none;
 }
 
+/* the bars sit above the cream column strip and the card, so the column
+   passes behind the carts and never cuts their edges */
 .duo__bar {
   position: relative;
-  z-index: 2;
+  z-index: 4;
   display: flex;
 align-items: flex-end;
 }
@@ -265,7 +267,7 @@ grid-template-columns: 1fr minmax(240px, 0.78fr) 1fr;
     align-self: stretch;
     padding: clamp(14px, 1.6vw, 22px) clamp(6px, 0.8vw, 10px) 0;
 border-radius: 0;
-    box-shadow: none;
+box-shadow: none;
   }
 
   /* the cream column runs up from the card to the cream top, so the purple
@@ -278,7 +280,7 @@ border-radius: 0;
     right: 0;
     bottom: 100%;
 height: 100vh;
-    background: var(--cream);
+background: var(--cream);
     z-index: 1;
   }
 
