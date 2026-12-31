@@ -528,3 +528,30 @@ html[lang="en"] .duo__label--crepe {
     text-align: center;
   }
 }
+
+/* ==========================================================================
+   DUO LOWER ROW ON PHONES — the slogan and the paragraph sit side by side on
+   the purple band, and the cream product card sits centred below them.
+   before, the paragraph dropped under the card, at the foot of the section.
+   ========================================================================== */
+@media (max-width: 899px) {
+  .duo__lower {
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas:
+      "title copy"
+      "products products";
+    column-gap: clamp(12px, 4vw, 24px);
+    align-items: start;
+    padding-top: clamp(14px, 3vw, 24px);
+  }
+
+  .duo__title {
+    margin-left: 0;
+  }
+
+  .duo__copy {
+    justify-self: start;
+    max-width: 23ch;
+    padding: clamp(24px, 5vw, 40px) 0 clamp(8px, 2vw, 14px);
+  }
+}
