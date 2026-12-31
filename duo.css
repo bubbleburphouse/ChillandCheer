@@ -498,15 +498,30 @@ html[lang="en"] .duo__label--crepe {
 }
 
 /* ==========================================================================
-   DUO BARS ON PHONES — the bar pictures are sized from the grid column, not
-   from the viewport, so the slush bar keeps its 11% wider draw that makes
-   both carts the same size. before, the left picture was capped by its
-   column while the right picture stayed at 41vw, so the two bars showed at
-   different sizes on small screens.
+   DUO BARS ON PHONES — both bar pictures sit on one bottom line, the slush
+   bar keeps its 11% wider draw that makes both carts look the same size, and
+   both are about 10% larger than before: the two pictures now take the full
+   row width between the gutters instead of sitting inside two fixed halves.
+   the slush picture is nudged down only a little (a share of its own width),
+   so its front wheels rest on the same line as the crepe bar wheels.
    ========================================================================== */
 @media (max-width: 899px) {
   .duo {
-    --duo-bar-w: calc((100vw - (var(--gutter) * 2) - var(--duo-gap)) / 2.22);
+    --duo-bar-w: calc((100vw - (var(--gutter) * 2) - 4px) / 2.11);
+  }
+
+  .duo__stage {
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    column-gap: 0;
+  }
+
+  .duo__bar img {
+    max-width: none;
+  }
+
+  .duo__bar--left img {
+    transform: translateY(calc(var(--duo-bar-w) * 0.035));
   }
 }
 
