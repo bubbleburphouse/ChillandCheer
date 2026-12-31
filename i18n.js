@@ -37,10 +37,10 @@
 
     /* hero */
     "NEW mini crepe rolls bar": "NOUVEAU bar à mini-crêpes roulées",
-    "Bring": "Apportez",
-    "the fun": "le plaisir",
-    "Serve": "Servez",
-    "the smile": "le sourire",
+    "Good": "De bons",
+    "Times,": "moments,",
+    "Taken Care": "pris en",
+    "Of.": "charge.",
 
     /* why us */
     "Why Chill & Cheer": "Pourquoi Chill & Cheer",
