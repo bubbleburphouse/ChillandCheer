@@ -296,6 +296,8 @@
       "Le bar à mini-crêpes roulées Chill & Cheer avec une machine à crêpes et un plateau de mini-crêpes roulées toutes chaudes",
     "A real juice slushy in a Chill & Cheer cup, held in one hand":
       "Un slush au vrai jus dans un verre Chill & Cheer, tenu dans une main",
+    "A hand holds a real juice slushy in a Chill & Cheer cup above another hand holding a plate of four mini crepe rolls":
+      "Une main tient un slush au vrai jus dans un verre Chill & Cheer au-dessus d'une autre main qui tient une assiette de quatre mini-crêpes roulées",
     "Three mini crepe rolls filled with chocolate, berry jam and caramel, held in a kraft paper tray":
       "Trois mini-crêpes roulées fourrées au chocolat, à la confiture de fruits rouges et au caramel, tenues dans un plateau en papier kraft",
     "Rosé gold Chill & Cheer bar for weddings": "Bar Chill & Cheer or rosé pour les mariages",
