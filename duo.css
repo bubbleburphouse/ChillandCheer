@@ -76,7 +76,9 @@
   filter: drop-shadow(0 10px 14px rgba(70, 36, 23, 0.16));
 }
 
-/* the cream card that carries the two products in the middle */
+/* the cream card that carries the two products in the middle.
+   it reaches up above the base of the bars, so the cream area at the top
+   of the card is taller than the space the products need */
 .duo__products {
   grid-area: products;
   position: relative;
@@ -85,7 +87,7 @@
   align-self: end;
   width: min(58vw, 220px);
   margin: calc(var(--duo-bar) * -0.16) 0 0;
-  padding: clamp(14px, 2vw, 20px) clamp(12px, 1.6vw, 16px) clamp(16px, 2vw, 22px);
+  padding: clamp(26px, 4.5vw, 38px) clamp(12px, 1.6vw, 16px) clamp(16px, 2vw, 22px);
   display: flex;
   flex-direction: column;
   gap: clamp(4px, 0.8vw, 10px);
@@ -204,7 +206,8 @@
 
   .duo__products {
     width: min(100%, 280px);
-    margin: calc(var(--duo-bar) * -0.1) 0 0;
+    margin: calc(var(--duo-bar) * -0.24) 0 0;
+    padding-top: clamp(34px, 3.8vw, 58px);
   }
 
   .duo__product--slush img {
