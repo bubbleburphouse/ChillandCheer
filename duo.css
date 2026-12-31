@@ -294,3 +294,9 @@ background: var(--cream);
     font-size: clamp(0.9rem, 2.115vw, 1.8rem);
   }
 }
+
+/* the scrolling marquee band under the gallery is turned off.
+   duo.css loads after styles.css, so this rule wins over the marquee styles */
+.marquee {
+  display: none;
+}
