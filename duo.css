@@ -1,14 +1,17 @@
 /* ==========================================================================
    SECTION 2 — WHY US (TWO BARS / PRODUCTS IN THE MIDDLE)
    Matches ref.png: cream top, purple band #bf9be0 starting behind the lower
-   third of the bars, two bars facing in, a tall cream card in the middle with
-   the combo product picture, slogan on the left, large copy on the right.
+   third of the bars, two bars facing in, a cream column in the middle that
+   runs from the cream top down through the purple band to the foot of the
+   section and carries the combo product picture, slogan on the left, large
+   copy on the right.
    ========================================================================== */
 .duo {
   --duo-purple: #bf9be0;
   --duo-pad-top: clamp(28px, 5vw, 72px);
   --duo-bar-w: 41vw;
   --duo-gap: clamp(14px, 4vw, 40px);
+  --duo-card-w: min(64vw, 280px);
   position: relative;
   padding: var(--duo-pad-top) 0 0;
   background: var(--cream);
@@ -61,6 +64,13 @@
   filter: drop-shadow(0 10px 14px rgba(70, 36, 23, 0.16));
 }
 
+/* the slushy bar picture has more empty canvas around the cart than the crepe
+   bar picture, so it is drawn a little wider to make both carts the same size
+   on screen. both share the same bottom line */
+.duo__bar--left img {
+  width: calc(var(--duo-bar-w) * 1.11);
+}
+
 /* ---------- lower row: slogan | products card | copy ---------- */
 .duo__lower {
   position: relative;
@@ -100,7 +110,7 @@
   position: relative;
   z-index: 3;
   justify-self: center;
-  width: min(72vw, 340px);
+  width: var(--duo-card-w);
   margin-top: clamp(18px, 3vw, 28px);
   padding: clamp(10px, 2vw, 18px) clamp(4px, 1vw, 10px) 0;
   background: var(--cream);
@@ -196,7 +206,8 @@
 @media (min-width: 900px) {
   .duo {
     --duo-bar-w: clamp(220px, 32vw, 430px);
-    --duo-gap: clamp(28px, 10vw, 132px);
+    --duo-gap: clamp(200px, 25vw, 350px);
+    --duo-card-w: clamp(170px, 19vw, 260px);
   }
 
   .duo__lower {
@@ -207,10 +218,25 @@
   }
 
   .duo__products {
-    width: clamp(240px, 28vw, 360px);
+    width: var(--duo-card-w);
     margin-top: 0;
     align-self: stretch;
     padding: clamp(14px, 1.6vw, 22px) clamp(6px, 0.8vw, 10px) 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  /* the cream column runs up from the card to the cream top, so the purple
+     band stops at the column on both sides. the column is narrower than the
+     gap between the bars, so it never crosses a bar */
+  .duo__products::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 100%;
+    height: 100vh;
+    background: var(--cream);
   }
 
   .duo__title {
