@@ -469,3 +469,17 @@ html[lang="en"] .duo__label--crepe {
   line-height: 1.1;
   color: var(--cream);
 }
+
+/* ==========================================================================
+   PHOTOS → DUO GAP — the photo row and the bar row below it are both cream,
+   so their two paddings stacked up into one dead band. the bottom padding of
+   the photo row and the top padding of the duo section are cut right down so
+   the bars come up under the "premium mobile bar" line.
+   ========================================================================== */
+.photos {
+  padding-bottom: clamp(2px, 0.4vw, 8px);
+}
+
+.duo {
+  padding-top: clamp(0px, 0.8vw, 14px);
+}
