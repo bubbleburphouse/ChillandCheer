@@ -551,6 +551,9 @@ html[lang="en"] .duo__label--crepe {
    the slogan is set smaller so its block is as tall as the paragraph; the
    paragraph is centred top to bottom beside the slogan (align-self: center),
    so its top and bottom sit even against "Good times, taken care of."
+   the slogan has no top padding on phones, so the row height is the slogan
+   text itself and the middle of the slogan lines up with the middle of the
+   paragraph (the old top padding pushed the slogan down).
    the cream card has 10px rounded top corners (was 20px), and the combo
    picture with the hands is drawn at 120% of the card instead of 150%, so
    the hands are smaller. the right edge of the picture still sits on the
@@ -571,6 +574,7 @@ html[lang="en"] .duo__label--crepe {
 
   .duo__title {
     margin-left: 0;
+    padding-top: 0;
     font-size: clamp(1.9rem, 7.8vw, 3rem);
   }
 
