@@ -498,16 +498,16 @@ html[lang="en"] .duo__label--crepe {
 }
 
 /* ==========================================================================
-   DUO BARS ON PHONES — both bar pictures sit on one bottom line, the slush
-   bar keeps its 11% wider draw that makes both carts look the same size, and
-   both are about 10% larger than before: the two pictures now take the full
-   row width between the gutters instead of sitting inside two fixed halves.
-   the slush picture is nudged down only a little (a share of its own width),
-   so its front wheels rest on the same line as the crepe bar wheels.
+   DUO BARS ON PHONES — both bar pictures sit on one bottom line. the slush
+   picture has more empty canvas than the crepe picture, so it is drawn 28%
+   wider (the 11% used before still left the slush cart smaller than the crepe
+   cart). both pictures take the row width between the gutters. the slush
+   picture is nudged down a little (a share of its own width), so its front
+   wheels rest on the same line as the crepe bar wheels.
    ========================================================================== */
 @media (max-width: 899px) {
   .duo {
-    --duo-bar-w: calc((100vw - (var(--gutter) * 2) - 4px) / 2.11);
+    --duo-bar-w: calc((100vw - (var(--gutter) * 2) - 4px) / 2.28);
   }
 
   .duo__stage {
@@ -521,7 +521,8 @@ html[lang="en"] .duo__label--crepe {
   }
 
   .duo__bar--left img {
-    transform: translateY(calc(var(--duo-bar-w) * 0.035));
+    width: calc(var(--duo-bar-w) * 1.28);
+    transform: translateY(calc(var(--duo-bar-w) * 0.05));
   }
 }
 
@@ -547,7 +548,8 @@ html[lang="en"] .duo__label--crepe {
 /* ==========================================================================
    DUO LOWER ROW ON PHONES — the slogan and the paragraph sit side by side on
    the purple band, and the cream product card sits centred below them.
-   before, the paragraph dropped under the card, at the foot of the section.
+   the slogan is set smaller so its block is as tall as the paragraph: its
+   top and its bottom line up with the copy on the right.
    ========================================================================== */
 @media (max-width: 899px) {
   .duo__lower {
@@ -562,11 +564,12 @@ html[lang="en"] .duo__label--crepe {
 
   .duo__title {
     margin-left: 0;
+    font-size: clamp(1.9rem, 7.8vw, 3rem);
   }
 
   .duo__copy {
     justify-self: start;
     max-width: 23ch;
-    padding: clamp(24px, 5vw, 40px) 0 clamp(8px, 2vw, 14px);
+    padding: clamp(26px, 5vw, 40px) 0 0;
   }
 }
