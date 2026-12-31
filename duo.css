@@ -79,7 +79,6 @@ align-items: flex-end;
 .duo__bar--left img {
   width: calc(var(--duo-bar-w) * 1.11);
 }
-
 /* ---------- lower row: slogan | products card | copy ---------- */
 .duo__lower {
   position: relative;
@@ -94,7 +93,6 @@ align-items: flex-end;
     "copy";
   align-items: center;
 }
-
 /* the slogan is right aligned and sits 10px in from the start of its column.
 the comma and the period are normal text after their letters, so they stay
    tight against the F and the S and are not floating */
@@ -165,7 +163,6 @@ section, into the wavy cream edge, so it never floats above the bottom */
   margin-bottom: -6%;
   filter: drop-shadow(0 12px 16px rgba(70, 36, 23, 0.14));
 }
-
 /* hand-lettered labels with curved arrows */
 .duo__label {
   position: absolute;
@@ -251,7 +248,7 @@ bottom: 96%;
        much wider than this gap, so it runs up behind the bars and shows in
        the narrow space between them */
     --duo-gap: 20px;
-    --duo-card-w: clamp(170px, 19vw, 260px);
+--duo-card-w: clamp(170px, 19vw, 260px);
   }
 
   .duo__lower {
@@ -299,4 +296,33 @@ background: var(--cream);
    duo.css loads after styles.css, so this rule wins over the marquee styles */
 .marquee {
   display: none;
+}
+
+/* ==========================================================================
+   HEADER LOGO — the new brand file assets/Logo-480.png (2057 x 401 px).
+   The header markup still names the old logo.webp / logo-480.png inside the
+   <picture>, so the old picture is hidden and the new file is drawn as the
+   background of the brand link at the same 38px height.
+   ========================================================================== */
+.site-header .brand {
+  display: inline-flex;
+  align-items: center;
+}
+
+.site-header .brand picture {
+  display: none;
+}
+
+.site-header .brand::before {
+  content: "";
+  display: block;
+  height: 38px;
+  aspect-ratio: 2057 / 401;
+  background: url("assets/Logo-480.png") left center / contain no-repeat;
+}
+
+@media (max-width: 559px) {
+  .site-header .brand::before {
+    height: 32px;
+  }
 }
