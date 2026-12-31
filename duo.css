@@ -1,0 +1,232 @@
+/* ==========================================================================
+   SECTION 2 — WHY US (TWO BARS / PRODUCTS IN THE MIDDLE)
+   Purple band #bf9be0 behind the lower half, two bars on top, a cream
+   products card in the middle, slogan left and copy right.
+   ========================================================================== */
+.duo {
+  --duo-purple: #bf9be0;
+  --duo-pad-top: clamp(14px, 2.2vw, 30px);
+  --duo-bar: min(42vw, 172px);
+  --duo-gap: clamp(8px, 1.6vw, 22px);
+  position: relative;
+  isolation: isolate;
+  padding: var(--duo-pad-top) 0 0;
+  background: var(--cream);
+  overflow: clip;
+}
+
+/* purple band — begins behind the lower part of the two bars */
+.duo__band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(var(--duo-pad-top) + var(--duo-bar) * 0.96);
+  bottom: 0;
+  background: var(--duo-purple);
+  z-index: 0;
+}
+
+/* tear line at the foot of the purple band */
+.duo__tear {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  z-index: 1;
+  height: clamp(20px, 3.2vw, 40px);
+  pointer-events: none;
+}
+
+.duo__tear svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.duo__inner {
+  position: relative;
+  z-index: 2;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "left right"
+    "products products"
+    "title title"
+    "copy copy";
+  column-gap: var(--duo-gap);
+  align-items: start;
+}
+
+.duo__bar {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.duo__bar--left { grid-area: left; }
+.duo__bar--right { grid-area: right; }
+
+.duo .duo__bar img {
+  width: var(--duo-bar);
+  max-width: 100%;
+  height: auto;
+}
+
+.duo__bar--right img {
+  filter: drop-shadow(0 10px 14px rgba(70, 36, 23, 0.16));
+}
+
+/* the cream card that carries the two products in the middle */
+.duo__products {
+  grid-area: products;
+  position: relative;
+  z-index: 3;
+  justify-self: center;
+  align-self: end;
+  width: min(58vw, 220px);
+  margin: calc(var(--duo-bar) * -0.16) 0 0;
+  padding: clamp(14px, 2vw, 20px) clamp(12px, 1.6vw, 16px) clamp(16px, 2vw, 22px);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(4px, 0.8vw, 10px);
+  background: var(--cream);
+  border-radius: 18px 18px 0 0;
+  box-shadow: 0 24px 44px -34px rgba(70, 36, 23, 0.62);
+}
+
+.duo__product {
+  position: relative;
+  margin: 0;
+}
+
+.duo__product--slush img {
+  width: 60%;
+  margin: 0 auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 16px 24px -20px rgba(70, 36, 23, 0.6);
+}
+
+.duo__product--crepe img {
+  width: 84%;
+  margin: 0 auto;
+  height: auto;
+  filter: drop-shadow(0 12px 16px rgba(70, 36, 23, 0.16));
+}
+
+/* hand-written style labels with curved arrows */
+.duo__label {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-width: 7.5em;
+  font-size: clamp(0.68rem, 1vw, 0.82rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--brown);
+  pointer-events: none;
+}
+
+.duo__label svg {
+  width: clamp(26px, 3vw, 38px);
+  height: auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.duo__label--slush {
+  top: 6%;
+  left: 0;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.duo__label--crepe {
+  right: 0;
+  bottom: 8%;
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.duo__title {
+  grid-area: title;
+  align-self: start;
+  padding: clamp(26px, 5vw, 44px) 0 0;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(2rem, 9vw, 3rem);
+  line-height: 0.92;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+  color: var(--brown);
+}
+
+.duo__title span {
+  display: block;
+}
+
+.duo__copy {
+  grid-area: copy;
+  align-self: start;
+  padding: clamp(18px, 3vw, 28px) 0 clamp(42px, 7vw, 64px);
+  font-size: clamp(0.95rem, 1.3vw, 1.1rem);
+  line-height: 1.6;
+  color: var(--brown);
+}
+
+.duo__copy p {
+  max-width: 32ch;
+}
+
+.duo__copy p + p {
+  margin-top: 0.9em;
+}
+
+@media (min-width: 900px) {
+  .duo {
+    --duo-bar: clamp(210px, 26vw, 350px);
+  }
+
+  .duo__inner {
+    grid-template-columns: 1fr minmax(200px, 0.8fr) 1fr;
+    grid-template-areas:
+      "left . right"
+      "title products copy";
+    column-gap: clamp(10px, 2vw, 36px);
+  }
+
+  .duo__products {
+    width: min(100%, 280px);
+    margin: calc(var(--duo-bar) * -0.1) 0 0;
+  }
+
+  .duo__product--slush img {
+    width: 62%;
+  }
+
+  .duo__product--crepe img {
+    width: 88%;
+  }
+
+  .duo__title {
+    align-self: center;
+    padding: 0 0 clamp(44px, 6vw, 80px);
+    font-size: clamp(2.1rem, 4.5vw, 3.7rem);
+  }
+
+  .duo__copy {
+    align-self: center;
+    padding: 0 0 clamp(44px, 6vw, 80px);
+    max-width: 34ch;
+  }
+}
