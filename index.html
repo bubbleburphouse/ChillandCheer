@@ -24,7 +24,7 @@
     />
     <link rel="preload" as="image" href="assets/bar-grass.webp?v=2" type="image/webp" fetchpriority="high" />
     <link rel="stylesheet" href="styles.css?v=104" />
-    <link rel="stylesheet" href="duo.css?v=2" />
+    <link rel="stylesheet" href="duo.css?v=3" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -141,13 +141,11 @@
 
       <!-- ============ 2. WHY US — TWO BARS, PRODUCTS IN THE MIDDLE ============ -->
       <section class="duo" id="why-us">
-        <span class="duo__band" aria-hidden="true"></span>
-        <div class="duo__inner">
+        <div class="duo__stage">
+          <span class="duo__band" aria-hidden="true"></span>
           <div class="duo__bar duo__bar--left">
-            <!-- add CNC_SlushyBar.png to the assets folder; until then the grass bar stands in -->
             <img
               src="assets/CNC_SlushyBar.png"
-              onerror="this.onerror=null;this.src='assets/bar-grass.webp?v=2'"
               alt="The Chill &amp; Cheer mobile slush bar in a grass finish, with a twin-bowl slush machine on a marble counter"
               width="864"
               height="1248"
@@ -157,10 +155,8 @@
           </div>
 
           <div class="duo__bar duo__bar--right">
-            <!-- add CNC_CrepeBar.png to the assets folder; until then the grass bar stands in -->
             <img
               src="assets/CNC_CrepeBar.png"
-              onerror="this.onerror=null;this.src='assets/bar-grass.webp?v=2'"
               alt="The Chill &amp; Cheer mini crepe rolls bar with a crepe maker and a tray of warm crepe rolls"
               width="864"
               height="1248"
@@ -168,45 +164,35 @@
               decoding="async"
             />
           </div>
+        </div>
 
-          <div class="duo__products">
-            <figure class="duo__product duo__product--slush">
-              <span class="duo__label duo__label--slush">
-                Real Juice Slushy
-                <svg viewBox="0 0 44 26" aria-hidden="true"><path d="M2 22C10 8 24 5 38 10" /><path d="M31 4l8 6-10 4" /></svg>
-              </span>
-              <img
-                src="assets/gallery-cup.webp"
-                alt="A real juice slushy in a Chill &amp; Cheer cup, held in one hand"
-                width="900"
-                height="1600"
-                loading="lazy"
-                decoding="async"
-              />
-            </figure>
-
-            <figure class="duo__product duo__product--crepe">
-              <span class="duo__label duo__label--crepe">
-                Mini Crêpe rolls
-                <svg viewBox="0 0 44 26" aria-hidden="true"><path d="M42 22C34 8 20 5 6 10" /><path d="M13 4L5 10l10 4" /></svg>
-              </span>
-              <img
-                src="assets/mini-crepe-roll-bar.webp?v=1"
-                alt="Three mini crepe rolls filled with chocolate, berry jam and caramel, held in a kraft paper tray"
-                width="760"
-                height="865"
-                loading="lazy"
-                decoding="async"
-              />
-            </figure>
-          </div>
-
+        <div class="duo__lower">
           <h2 class="duo__title">
             <span>Good</span>
             <span>Times<span style="display: inline-block; width: 0">,</span></span>
             <span>Taken</span>
             <span>Care&nbsp;Of.</span>
           </h2>
+
+          <div class="duo__products">
+            <span class="duo__label duo__label--slush">
+              Real Juice Slushy
+              <svg class="duo__label-arrow" viewBox="0 0 56 34" aria-hidden="true"><path d="M4 28C14 12 30 8 48 14" /><path d="M40 6l9 8-11 5" /></svg>
+            </span>
+            <img
+              class="duo__combo"
+              src="assets/Perfect-Combos_CNC.png"
+              alt="A hand holds a real juice slushy in a Chill &amp; Cheer cup above another hand holding a plate of four mini crepe rolls"
+              width="864"
+              height="1152"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="duo__label duo__label--crepe">
+              Mini Crêpe&nbsp;rolls
+              <svg class="duo__label-arrow" viewBox="0 0 56 34" aria-hidden="true"><path d="M52 28C42 12 26 8 8 14" /><path d="M16 6 7 14l11 5" /></svg>
+            </span>
+          </div>
 
           <div class="duo__copy">
             <p>
@@ -216,9 +202,10 @@
             <p>Great food, good drinks, and one less thing for you to worry about.</p>
           </div>
         </div>
+
         <div class="duo__tear" aria-hidden="true">
           <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
-            <path d="M0 30 L30 24 L58 31 L86 21 L118 29 L148 23 L178 32 L212 24 L244 30 L276 19 L308 28 L340 22 L374 31 L406 25 L438 17 L472 27 L504 21 L536 29 L568 23 L600 32 L632 24 L664 29 L696 19 L728 28 L760 22 L794 31 L826 24 L858 18 L892 27 L924 21 L958 30 L990 23 L1022 29 L1054 20 L1088 27 L1120 22 L1154 30 L1186 24 L1218 19 L1252 28 L1284 22 L1316 31 L1348 25 L1380 20 L1412 28 L1440 23 L1440 48 L0 48 Z" fill="#fff9e7" />
+            <path d="M0 26 C 60 12 120 12 180 24 S 300 38 360 24 S 480 10 540 22 S 660 38 720 26 S 840 12 900 24 S 1020 38 1080 24 S 1200 10 1260 22 S 1380 36 1440 24 L1440 48 L0 48 Z" fill="#fff9e7" />
           </svg>
         </div>
       </section>
