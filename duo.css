@@ -599,3 +599,20 @@ html[lang="en"] .duo__label--crepe {
     left: calc(4% + 20px);
   }
 }
+
+/* ==========================================================================
+   HEADER BACKGROUND — a solid cream bar behind the fixed navigation on every
+   page and at every scroll position, so nav links never sit over page text,
+   cards or photos. replaces the old transparent header and the translucent
+   blurred scrolled state.
+   ========================================================================== */
+.site-header,
+.site-header.is-scrolled {
+  background: #fff9e7;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.site-header.is-scrolled {
+  border-bottom-color: var(--brown-10);
+}
