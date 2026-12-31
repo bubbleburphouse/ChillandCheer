@@ -337,3 +337,12 @@ background: var(--cream);
     height: 32px;
   }
 }
+
+/* the slush bar (left cart) sits 50px further right on desktop, closer to the
+   cream column in the middle. it is moved with a shift only, so the 20px gap
+   between the two bar pictures and the place of the right cart do not change */
+@media (min-width: 900px) {
+  .duo__bar--left img {
+    transform: translateX(50px);
+  }
+}
