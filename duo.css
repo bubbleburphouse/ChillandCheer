@@ -483,3 +483,16 @@ html[lang="en"] .duo__label--crepe {
 .duo {
   padding-top: clamp(0px, 0.8vw, 14px);
 }
+
+/* ==========================================================================
+   PACKAGE CARDS — equal height. the desktop grid sets align-items: start, so
+   each card stops at its own content and shorter cards leave a gap under
+   them. stretch makes every card in a row as tall as the tallest card in that
+   row; the card is a column flex box and its button has margin-top: auto, so
+   the button still sits on the bottom edge of every card.
+   ========================================================================== */
+@media (min-width: 900px) {
+  .package-grid {
+    align-items: stretch;
+  }
+}
