@@ -73,9 +73,6 @@
   width: var(--duo-bar);
   max-width: 100%;
   height: auto;
-}
-
-.duo__bar--right img {
   filter: drop-shadow(0 10px 14px rgba(70, 36, 23, 0.16));
 }
 
