@@ -97,10 +97,11 @@ align-items: flex-end;
     "copy";
   align-items: center;
 }
-/* the slogan is right aligned and sits 10px in from the start of its column.
-the comma and the period hang outside their letter, so the last letters
-   D, S, N and F share one right edge and the marks stay tight against the
-   S and the F */
+/* the slogan is right aligned and sits 10px in from the start of its column
+on small screens (on desktop it moves to the end of its column, see the
+media query below). the comma and the period hang outside their letter, so
+the last letters D, S, N and F share one right edge and the marks stay tight
+against the S and the F */
 .duo__title {
   grid-area: title;
   position: relative;
@@ -161,18 +162,19 @@ box-shadow: 0 24px 44px -34px rgba(70, 36, 23, 0.55);
 }
 
 /* the combos are drawn larger than the card: the hands, the slush cup and the
-   crepe plate are wider than the cream column. the picture is shifted well to
-   the left (margin-left -56%), so its right edge sits about 6% inside the
-   cream column and the whole arm that holds the drink stays within the cream
-   box. the crepe plate on the left reaches a little over the purple band.
-the small negative bottom margin lets the forearm run to the foot of the
-section, into the wavy cream edge, so it never floats above the bottom */
+   crepe plate are wider than the cream column. the picture is shifted to the
+   left by half its width, then the card padding is added back, so the right
+   edge of the picture sits exactly on the right edge of the cream card and
+   the hand with the drink stays within the cream box. the crepe plate on the
+   left reaches a little over the purple band. the small negative bottom
+margin lets the forearm run to the foot of the section, into the wavy cream
+   edge, so it never floats above the bottom */
 .duo__combo {
   display: block;
   width: 150%;
   max-width: none;
   height: auto;
-  margin-left: -56%;
+  margin-left: calc(clamp(4px, 1vw, 10px) - 50%);
   margin-bottom: -6%;
   filter: drop-shadow(0 12px 16px rgba(70, 36, 23, 0.14));
 }
@@ -298,8 +300,18 @@ background: var(--cream);
   }
 
   .duo__title {
+    /* the slogan sits at the end (right edge) of its column, so the space
+       from the slogan to the cream column equals the space from the cream
+       column to the copy on the right: both are the column gap */
+    justify-self: end;
+    margin-left: 0;
     padding: 0 0 clamp(40px, 5vw, 72px);
     font-size: clamp(2.6rem, 5.8vw, 4.9rem);
+  }
+
+  /* the card uses the wider desktop side padding */
+  .duo__combo {
+    margin-left: calc(clamp(6px, 0.8vw, 10px) - 50%);
   }
 
   .duo__copy {
