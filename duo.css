@@ -413,9 +413,9 @@ background: var(--cream);
 }
 
 .duo__label--slush .duo__label-arrow {
-  left: calc(102% - 5px);
+  left: calc(102% - 15px);
   top: calc(0.5% - 5px);
-  transform: rotate(75deg);
+  transform: rotate(55deg);
 }
 
 .duo__label--crepe {
