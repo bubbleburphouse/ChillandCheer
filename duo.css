@@ -363,3 +363,15 @@ background: var(--cream);
     transform: translate(50px, 15px);
   }
 }
+
+/* ==========================================================================
+   OCCASIONS HEADING — the space from "WHAT WE DO" to "A bar for every
+   occasion" and the space from that heading to the copy below should look
+   the same. the flex gap of the section head is already equal for both, but
+   the large serif has a tight line box and descenders that hang below it,
+   so the gap under the heading looks smaller. the copy gets a small extra
+   top margin to make the two gaps read as one size.
+   ========================================================================== */
+.occasions .section-head--center .section-sub {
+  margin-top: clamp(5px, 0.55vw, 9px);
+}
