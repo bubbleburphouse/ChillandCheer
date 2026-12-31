@@ -424,7 +424,8 @@ background: var(--cream);
 }
 
 .duo__label--crepe .duo__label-arrow {
-  right: calc(2% + 15px);
+  right: calc(2% + 20px);
+  transform: rotate(15deg);
 }
 
 html[lang="en"] .duo__label--crepe {
