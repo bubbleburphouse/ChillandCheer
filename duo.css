@@ -2,14 +2,14 @@
    SECTION 2 — WHY US (TWO BARS / PRODUCTS IN THE MIDDLE)
    Matches ref.png: cream top, purple band #bf9be0 starting behind the lower
    third of the bars, two bars facing in, a cream column in the middle that
-   runs from the cream top down through the purple band to the foot of the
+runs from the cream top down through the purple band to the foot of the
    section and carries the combo product picture, right aligned slogan on the
    left, large copy on the right.
    ========================================================================== */
 .duo {
   --duo-purple: #bf9be0;
   --duo-pad-top: clamp(28px, 5vw, 72px);
-  --duo-bar-w: 41vw;
+--duo-bar-w: 41vw;
   --duo-gap: clamp(14px, 4vw, 40px);
   --duo-card-w: min(64vw, 280px);
   position: relative;
@@ -19,7 +19,7 @@
 }
 
 /* layer order inside the section (no stacking context on the two rows, so the
-   bars can paint in front of the cream column while the column stays in front
+bars can paint in front of the cream column while the column stays in front
    of the purple band):
    0  purple band
    1  cream column above the card
@@ -32,7 +32,7 @@
   position: relative;
   max-width: var(--container);
   margin: 0 auto;
-  padding: 0 var(--gutter);
+padding: 0 var(--gutter);
   display: grid;
   grid-template-columns: 1fr 1fr;
   column-gap: var(--duo-gap);
@@ -41,7 +41,7 @@
 
 /* the purple band starts behind the lower third of the bars and runs down to
    the bottom of the section. it is pinned to the bar row, so it always sits
-   at the same height on the bars whatever size the bar pictures are */
+at the same height on the bars whatever size the bar pictures are */
 .duo__band {
   position: absolute;
   left: 50%;
@@ -58,7 +58,7 @@
   position: relative;
   z-index: 2;
   display: flex;
-  align-items: flex-end;
+align-items: flex-end;
 }
 
 .duo__bar--left { justify-content: flex-end; }
@@ -71,7 +71,6 @@
   height: auto;
   filter: drop-shadow(0 10px 14px rgba(70, 36, 23, 0.16));
 }
-
 /* the slushy bar picture has more empty canvas around the cart than the crepe
    bar picture, so it is drawn a little wider to make both carts the same size
    on screen. both share the same bottom line */
@@ -95,7 +94,7 @@
 }
 
 /* the slogan is right aligned and sits 10px in from the start of its column.
-   the comma and the period are normal text after their letters, so they stay
+the comma and the period are normal text after their letters, so they stay
    tight against the F and the S and are not floating */
 .duo__title {
   grid-area: title;
@@ -107,7 +106,7 @@
   max-width: 100%;
   margin-left: 10px;
   padding-top: clamp(26px, 5vw, 40px);
-  font-family: var(--font-display);
+font-family: var(--font-display);
   font-weight: 500;
   font-size: clamp(2.4rem, 9vw, 3.4rem);
   line-height: 0.98;
@@ -127,7 +126,6 @@
 .duo__ch {
   position: relative;
 }
-
 /* the comma and the period flow right after their letter */
 .duo__punct {
   position: static;
@@ -138,7 +136,7 @@
    bottom edge of the card instead of floating above it */
 .duo__products {
   grid-area: products;
-  position: relative;
+position: relative;
   z-index: 3;
   justify-self: center;
   display: flex;
@@ -149,13 +147,13 @@
   padding: clamp(10px, 2vw, 18px) clamp(4px, 1vw, 10px) 0;
   background: var(--cream);
   border-radius: 20px 20px 0 0;
-  box-shadow: 0 24px 44px -34px rgba(70, 36, 23, 0.55);
+box-shadow: 0 24px 44px -34px rgba(70, 36, 23, 0.55);
 }
 
 /* the combos are drawn larger than the card: the hands, the slush cup and the
    crepe plate are wider than the cream column and overhang it on both sides.
    the small negative bottom margin lets the forearm run to the foot of the
-   section, into the wavy cream edge, so it never floats above the bottom */
+section, into the wavy cream edge, so it never floats above the bottom */
 .duo__combo {
   display: block;
   width: 125%;
@@ -169,7 +167,7 @@
 /* hand-lettered labels with curved arrows */
 .duo__label {
   position: absolute;
-  z-index: 4;
+z-index: 4;
   width: min-content;
   font-family: var(--font-sans);
   font-size: clamp(0.85rem, 1.55vw, 1.15rem);
@@ -185,7 +183,7 @@
   height: auto;
   fill: none;
   stroke: var(--brown);
-  stroke-width: 3.2;
+stroke-width: 3.2;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
@@ -209,7 +207,7 @@
 
 .duo__label--crepe .duo__label-arrow {
   right: -8%;
-  bottom: 96%;
+bottom: 96%;
 }
 
 .duo__copy {
@@ -218,7 +216,8 @@
   z-index: 2;
   max-width: 23ch;
   padding: clamp(22px, 4vw, 30px) 0 clamp(46px, 8vw, 70px);
-  font-size: clamp(1rem, 2.35vw, 1.6rem);
+  /* 10% smaller than before */
+  font-size: clamp(0.9rem, 2.115vw, 1.44rem);
   line-height: 1.34;
   color: var(--brown);
 }
@@ -226,7 +225,6 @@
 .duo__copy p + p {
   margin-top: 0.9em;
 }
-
 /* ---------- soft wavy cream edge at the foot of the purple band ---------- */
 .duo__tear {
   position: absolute;
@@ -246,7 +244,7 @@
 
 @media (min-width: 900px) {
   .duo {
-    --duo-bar-w: clamp(220px, 32vw, 430px);
+--duo-bar-w: clamp(220px, 32vw, 430px);
     /* 20px between the two bar pictures. the cream column above the card is
        much wider than this gap, so it runs up behind the bars and shows in
        the narrow space between them */
@@ -255,7 +253,7 @@
   }
 
   .duo__lower {
-    grid-template-columns: 1fr minmax(240px, 0.78fr) 1fr;
+grid-template-columns: 1fr minmax(240px, 0.78fr) 1fr;
     grid-template-areas: "title products copy";
     column-gap: clamp(16px, 2.5vw, 44px);
     align-items: center;
@@ -266,7 +264,7 @@
     margin-top: 0;
     align-self: stretch;
     padding: clamp(14px, 1.6vw, 22px) clamp(6px, 0.8vw, 10px) 0;
-    border-radius: 0;
+border-radius: 0;
     box-shadow: none;
   }
 
@@ -279,7 +277,7 @@
     left: 0;
     right: 0;
     bottom: 100%;
-    height: 100vh;
+height: 100vh;
     background: var(--cream);
     z-index: 1;
   }
@@ -291,6 +289,6 @@
 
   .duo__copy {
     padding: 0 0 clamp(40px, 5vw, 72px);
-    font-size: clamp(1rem, 2.35vw, 2rem);
+    font-size: clamp(0.9rem, 2.115vw, 1.8rem);
   }
 }
