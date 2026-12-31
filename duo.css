@@ -161,17 +161,17 @@ box-shadow: 0 24px 44px -34px rgba(70, 36, 23, 0.55);
 }
 
 /* the combos are drawn larger than the card: the hands, the slush cup and the
-   crepe plate are wider than the cream column and overhang it on both sides.
-   the plate reaches out over the purple band on the left, and the cup rises
-   between the two carts. the small negative bottom margin lets the forearm
-run to the foot of the section, into the wavy cream edge, so it never
-   floats above the bottom */
+   crepe plate are wider than the cream column. the picture is shifted to the
+   left (margin-left -37%), so the arm that holds the drink stays inside the
+   cream column instead of running out over the purple band. the small
+   negative bottom margin lets the forearm run to the foot of the section,
+into the wavy cream edge, so it never floats above the bottom */
 .duo__combo {
   display: block;
   width: 150%;
   max-width: none;
   height: auto;
-  margin-left: -25%;
+  margin-left: -37%;
   margin-bottom: -6%;
   filter: drop-shadow(0 12px 16px rgba(70, 36, 23, 0.14));
 }
