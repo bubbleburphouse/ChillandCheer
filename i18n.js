@@ -58,6 +58,14 @@
     "Colour-matched to your palette or brand.":
       "Couleurs assorties à votre palette ou à votre marque.",
 
+    /* why us — two bars, products in the middle */
+    "Real Juice Slushy": "Slush au vrai jus",
+    "Mini Crêpe rolls": "Mini-crêpes roulées",
+    "From refreshing slushies to freshly made mini crêpe rolls, we bring the good stuff straight to your event.":
+      "Des slush rafraîchissants aux mini-crêpes roulées tout juste faites, nous apportons le bonheur directement à votre événement.",
+    "Great food, good drinks, and one less thing for you to worry about.":
+      "De la bonne nourriture, de bonnes boissons, et une chose de moins à gérer pour vous.",
+
     /* occasions */
     "What we do": "Ce que nous faisons",
     "A bar for every occasion": "Un bar pour chaque occasion",
@@ -284,6 +292,12 @@
       "Le bar à slush mobile Chill & Cheer en fini gazon, avec une machine à slush à deux bacs sur un comptoir de marbre",
     "Chill & Cheer slush bar with a real-juice menu card":
       "Bar à slush Chill & Cheer avec une carte de menu au vrai jus",
+    "The Chill & Cheer mini crepe rolls bar with a crepe maker and a tray of warm crepe rolls":
+      "Le bar à mini-crêpes roulées Chill & Cheer avec une machine à crêpes et un plateau de mini-crêpes roulées toutes chaudes",
+    "A real juice slushy in a Chill & Cheer cup, held in one hand":
+      "Un slush au vrai jus dans un verre Chill & Cheer, tenu dans une main",
+    "Three mini crepe rolls filled with chocolate, berry jam and caramel, held in a kraft paper tray":
+      "Trois mini-crêpes roulées fourrées au chocolat, à la confiture de fruits rouges et au caramel, tenues dans un plateau en papier kraft",
     "Rosé gold Chill & Cheer bar for weddings": "Bar Chill & Cheer or rosé pour les mariages",
     "Black sequin Chill & Cheer bar for corporate events":
       "Bar Chill & Cheer à sequins noirs pour les événements d'entreprise",
@@ -319,7 +333,6 @@
     "Language": "Langue",
     "Switch the site between English and French": "Basculer le site entre l'anglais et le français",
   };
-
   var HEAD = {
     en: {
       title: "Chill & Cheer — Premium Mobile Slush Bar",
@@ -370,7 +383,6 @@
         var store = attrOrigins.get(el) || {};
         if (!(attr in store)) store[attr] = current;
         attrOrigins.set(el, store);
-
         var english = store[attr];
         var key = normalise(english);
         el.setAttribute(attr, lang === "fr" && frByKey[key] ? frByKey[key] : english);
@@ -411,7 +423,6 @@
     document.documentElement.lang = lang;
     applyText(document.body);
     applyAttributes(document.body);
-
     var head = HEAD[lang] || HEAD.en;
     document.title = head.title;
     var description = document.querySelector('meta[name="description"]');
