@@ -375,3 +375,18 @@ background: var(--cream);
 .occasions .section-head--center .section-sub {
   margin-top: clamp(5px, 0.55vw, 9px);
 }
+
+/* ==========================================================================
+   DUO COPY — the paragraph beside the combo picture is set 20% smaller.
+   the old size was clamp(0.9rem, 2.115vw, ...); these rules are at the end
+   of the file so they win over the earlier .duo__copy rules at every width.
+   ========================================================================== */
+.duo__copy {
+  font-size: clamp(0.72rem, 1.692vw, 1.152rem);
+}
+
+@media (min-width: 900px) {
+  .duo__copy {
+    font-size: clamp(0.72rem, 1.692vw, 1.44rem);
+  }
+}
