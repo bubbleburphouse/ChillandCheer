@@ -247,10 +247,10 @@
 @media (min-width: 900px) {
   .duo {
     --duo-bar-w: clamp(220px, 32vw, 430px);
-    /* a tight gap between the bars. the cream column above the card is wider
-       than this gap, so the inner edges of the carts tuck in front of the
-       column and the bars sit close to the centre */
-    --duo-gap: clamp(96px, 11vw, 170px);
+    /* 20px between the two bar pictures. the cream column above the card is
+       much wider than this gap, so it runs up behind the bars and shows in
+       the narrow space between them */
+    --duo-gap: 20px;
     --duo-card-w: clamp(170px, 19vw, 260px);
   }
 
