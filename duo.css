@@ -392,21 +392,21 @@ background: var(--cream);
 }
 
 /* ==========================================================================
-   DUO LABELS — both hand-lettered labels now sit inside the cream column.
+   DUO LABELS — both hand-lettered labels sit inside the cream column.
 
-   "Real Juice Slushy": moves up and right from the left edge (left -8% to 0,
-   top 2% to 0.5%). its arrow sits a little further right (94% to 102% of the
-   label width) and is turned 75 degrees clockwise, so it points down at the
-   slush cup instead of up and to the right.
+   "Real Juice Slushy": inside the left edge of the card with a 4% margin
+   (about 10px on desktop, the same as the card's side padding), top 0.5%.
+   its arrow sits to the right of the label (102% of the label width) and is
+   turned 75 degrees clockwise, so it points down at the slush cup.
 
-   "Mini Crêpe Rolls": moves left from outside the right edge (right -14% to
+   "Mini Crêpe Rolls": moved left from outside the right edge (right -14% to
    3%), the arrow with it (right -8% to 2%), so the label and the arrow stay
    inside the cream card. the capital R is made with text-transform, for
    English only, so the French label keeps its own wording and case.
    ========================================================================== */
 .duo__label--slush {
   top: 0.5%;
-  left: 0;
+  left: 4%;
 }
 
 .duo__label--slush .duo__label-arrow {
