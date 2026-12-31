@@ -496,3 +496,16 @@ html[lang="en"] .duo__label--crepe {
     align-items: stretch;
   }
 }
+
+/* ==========================================================================
+   DUO BARS ON PHONES — the bar pictures are sized from the grid column, not
+   from the viewport, so the slush bar keeps its 11% wider draw that makes
+   both carts the same size. before, the left picture was capped by its
+   column while the right picture stayed at 41vw, so the two bars showed at
+   different sizes on small screens.
+   ========================================================================== */
+@media (max-width: 899px) {
+  .duo {
+    --duo-bar-w: calc((100vw - (var(--gutter) * 2) - var(--duo-gap)) / 2.22);
+  }
+}
