@@ -55,7 +55,7 @@ at the same height on the bars whatever size the bar pictures are */
 }
 
 /* the bars sit above the cream column strip and the card, so the column
-   passes behind the carts and never cuts their edges */
+passes behind the carts and never cuts their edges */
 .duo__bar {
   position: relative;
   z-index: 4;
@@ -78,6 +78,10 @@ align-items: flex-end;
    on screen. both share the same bottom line */
 .duo__bar--left img {
   width: calc(var(--duo-bar-w) * 1.11);
+  /* the slushy picture is drawn 11% larger, so the empty strip under its
+     wheels also grows and the cart sits a bit higher than the crepe cart.
+     it is nudged down so both front wheels rest on the same line */
+  transform: translateY(15px);
 }
 /* ---------- lower row: slogan | products card | copy ---------- */
 .duo__lower {
@@ -338,11 +342,11 @@ background: var(--cream);
   }
 }
 
-/* the slush bar (left cart) sits 50px further right on desktop, closer to the
-   cream column in the middle. it is moved with a shift only, so the 20px gap
-   between the two bar pictures and the place of the right cart do not change */
+/* the slush bar (left cart) sits 50px further right and 15px lower on desktop,
+   so its front wheel rests on the same line as the crepe bar wheel and both
+   carts frame the cream column */
 @media (min-width: 900px) {
   .duo__bar--left img {
-    transform: translateX(50px);
+    transform: translate(50px, 15px);
   }
 }
