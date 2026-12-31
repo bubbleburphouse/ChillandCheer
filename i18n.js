@@ -348,6 +348,14 @@
     },
   };
 
+  /* the section 2 slogan is built letter by letter by the page so its lines can
+     be justified (left letters and last letters both flush). it is owned here
+     as well, so the French version is rebuilt with the same letter layout */
+  var TITLE_LINES = {
+    en: ["Good", "Times,", "Taken", "Care Of."],
+    fr: ["De bons", "moments,", "pris", "en charge."],
+  };
+
   /* ---------- matching ----------
      Keys are matched on a normalised copy of the text: curly quotes and dashes
      folded to plain ones, non-breaking spaces flattened, runs of whitespace
@@ -372,6 +380,52 @@
   var textOrigins = new WeakMap();
   var attrOrigins = new WeakMap();
   var ATTRIBUTES = ["alt", "aria-label", "placeholder", "title", "content"];
+
+  function buildTitleLine(text) {
+    var punct = "";
+    var tail = text.charAt(text.length - 1);
+    if (tail === "," || tail === ".") {
+      punct = tail;
+      text = text.slice(0, -1);
+    }
+
+    var line = document.createElement("span");
+    line.className = "duo__line";
+    line.setAttribute("aria-hidden", "true");
+
+    Array.prototype.forEach.call(text, function (ch) {
+      var item = document.createElement("span");
+      if (ch === " ") {
+        item.className = "duo__space";
+        item.innerHTML = "&nbsp;";
+      } else {
+        item.className = "duo__ch";
+        item.textContent = ch;
+      }
+      line.appendChild(item);
+    });
+
+    if (punct) {
+      var mark = document.createElement("span");
+      mark.className = "duo__punct";
+      mark.textContent = punct;
+      line.lastElementChild.appendChild(mark);
+    }
+
+    return line;
+  }
+
+  function syncTitle() {
+    var title = document.querySelector(".duo__title");
+    if (!title) return;
+
+    var lines = TITLE_LINES[lang] || TITLE_LINES.en;
+    while (title.firstChild) title.removeChild(title.firstChild);
+    lines.forEach(function (text) {
+      title.appendChild(buildTitleLine(text));
+    });
+    title.setAttribute("aria-label", lines.join(" "));
+  }
 
   function applyAttributes(root) {
     var nodes = root.querySelectorAll("[alt], [aria-label], [placeholder], [title]");
@@ -425,6 +479,7 @@
     document.documentElement.lang = lang;
     applyText(document.body);
     applyAttributes(document.body);
+    syncTitle();
     var head = HEAD[lang] || HEAD.en;
     document.title = head.title;
     var description = document.querySelector('meta[name="description"]');
