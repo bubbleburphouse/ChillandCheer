@@ -24,6 +24,7 @@
     />
     <link rel="preload" as="image" href="assets/bar-grass.webp?v=2" type="image/webp" fetchpriority="high" />
     <link rel="stylesheet" href="styles.css?v=104" />
+    <link rel="stylesheet" href="duo.css?v=1" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -37,7 +38,6 @@
             <img src="assets/logo-480.png" alt="Chill & Cheer" width="480" height="108" decoding="async" />
           </picture>
         </a>
-
         <nav class="nav" id="primaryNav" aria-label="Primary">
           <a href="#why-us">Why Us</a>
           <a href="#services">Services</a>
@@ -53,7 +53,6 @@
             <button class="lang__btn is-active" type="button" data-lang="en" aria-pressed="true">EN</button>
             <button class="lang__btn" type="button" data-lang="fr" aria-pressed="false">FR</button>
           </div>
-
           <a
             class="header-social"
             href="https://instagram.com/chillncheerstation"
@@ -74,7 +73,6 @@
         </div>
       </div>
     </header>
-
     <main id="main">
       <!-- ============ 3B. FROM THE BAR (PHOTOS) ============ -->
       <section class="photos" id="photos">
@@ -139,7 +137,6 @@
           <span class="micro">Premium mobile bar</span>
           <span class="micro micro--dot">Eastern Ontario &amp; Western Quebec</span>
         </div>
-
       </section>
 
       <!-- ============ 1. HERO ============ -->
@@ -183,123 +180,159 @@
         </div>
       </section>
 
-    <!-- the bar that travels from the hero into the section below -->
-    <div class="bar-travel" id="barTravel" aria-hidden="true">
-      <img src="assets/bar-grass.webp?v=2" alt="" width="461" height="663" fetchpriority="high" decoding="async" />
-    </div>
+      <!-- the bar that travels from the hero into the section below -->
+      <div class="bar-travel" id="barTravel" aria-hidden="true">
+        <img src="assets/bar-grass.webp?v=2" alt="" width="461" height="663" fetchpriority="high" decoding="async" />
+      </div>
 
-      <!-- ============ 2. WHY US / REAL JUICE ============ -->
-      <section class="juice" id="why-us">
-        <div class="juice__grid">
-          <div class="juice__copy">
-            <span class="eyebrow">Why Chill &amp; Cheer</span>
-            <h2 class="juice__title">
-              Not just a drink station.<br />
-              <em>A whole&nbsp;experience.</em>
-            </h2>
-            <p class="lede">
-              A premium mobile slush bar experience for weddings, corporate events, festivals, and
-              private parties — serving quality frozen drinks and mocktail favourites for all&nbsp;ages.
-            </p>
-            <div class="btn-row">
-              <a class="btn btn--pink" href="#contact">
-                Book Your Bar
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg>
-              </a>
-              <a class="btn btn--ghost" href="#packages">View Packages</a>
-            </div>
-          </div>
-
-          <div class="juice__product" data-parallax="-0.03">
+      <!-- ============ 2. WHY US — TWO BARS, PRODUCTS IN THE MIDDLE ============ -->
+      <section class="duo" id="why-us">
+        <span class="duo__band" aria-hidden="true"></span>
+        <div class="duo__inner">
+          <div class="duo__bar duo__bar--left juice__product">
             <img
               src="assets/bar-grass.webp?v=2"
-              alt="Chill &amp; Cheer slush bar with a real-juice menu card"
+              alt="The Chill &amp; Cheer mobile slush bar in a grass finish, with a twin-bowl slush machine on a marble counter"
               width="461"
               height="663"
               loading="lazy"
+              decoding="async"
             />
           </div>
 
-          <div class="juice__type">
-            <h2 class="juice__display">
-              <span>Made with</span>
-              <span class="juice__display-em">real&nbsp;juice</span>
-            </h2>
-            <p class="juice__sub">Favourite for all&nbsp;ages.</p>
-            <ul class="juice__proof">
-              <li><span>01</span> Real fruit juice. Never a powder mix.</li>
-              <li><span>02</span> Zero-alcohol by default — spike it if you like.</li>
-              <li><span>03</span> Colour-matched to your palette or brand.</li>
-            </ul>
+          <div class="duo__bar duo__bar--right">
+            <!-- add the mini crepe bar picture at assets/bar-crepe.webp; until then the slush bar stands in -->
+            <img
+              src="assets/bar-crepe.webp"
+              onerror="this.onerror=null;this.src='assets/bar-grass.webp?v=2'"
+              alt="The Chill &amp; Cheer mini crepe rolls bar with a crepe maker and a tray of warm crepe rolls"
+              width="461"
+              height="663"
+              loading="lazy"
+              decoding="async"
+            />
           </div>
+
+          <div class="duo__products">
+            <figure class="duo__product duo__product--slush">
+              <span class="duo__label duo__label--slush">
+                Real Juice Slushy
+                <svg viewBox="0 0 44 26" aria-hidden="true"><path d="M2 22C10 8 24 5 38 10" /><path d="M31 4l8 6-10 4" /></svg>
+              </span>
+              <img
+                src="assets/gallery-cup.webp"
+                alt="A real juice slushy in a Chill &amp; Cheer cup, held in one hand"
+                width="900"
+                height="1600"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+
+            <figure class="duo__product duo__product--crepe">
+              <span class="duo__label duo__label--crepe">
+                Mini Crêpe rolls
+                <svg viewBox="0 0 44 26" aria-hidden="true"><path d="M42 22C34 8 20 5 6 10" /><path d="M13 4L5 10l10 4" /></svg>
+              </span>
+              <img
+                src="assets/mini-crepe-roll-bar.webp?v=1"
+                alt="Three mini crepe rolls filled with chocolate, berry jam and caramel, held in a kraft paper tray"
+                width="760"
+                height="865"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+          </div>
+
+          <h2 class="duo__title">
+            <span>Good</span>
+            <span>Times<span style="display: inline-block; width: 0">,</span></span>
+            <span>Taken</span>
+            <span>Care&nbsp;Of.</span>
+          </h2>
+
+          <div class="duo__copy">
+            <p>
+              From refreshing slushies to freshly made mini crêpe rolls, we bring the good stuff
+              straight to your event.
+            </p>
+            <p>Great food, good drinks, and one less thing for you to worry about.</p>
+          </div>
+        </div>
+        <div class="duo__tear" aria-hidden="true">
+          <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+            <path d="M0 30 L30 24 L58 31 L86 21 L118 29 L148 23 L178 32 L212 24 L244 30 L276 19 L308 28 L340 22 L374 31 L406 25 L438 17 L472 27 L504 21 L536 29 L568 23 L600 32 L632 24 L664 29 L696 19 L728 28 L760 22 L794 31 L826 24 L858 18 L892 27 L924 21 L958 30 L990 23 L1022 29 L1054 20 L1088 27 L1120 22 L1154 30 L1186 24 L1218 19 L1252 28 L1284 22 L1316 31 L1348 25 L1380 20 L1412 28 L1440 23 L1440 48 L0 48 Z" fill="#fff9e7" />
+          </svg>
         </div>
       </section>
 
       <!-- ============ 3. OCCASIONS ============ -->
       <section class="occasions" id="services">
         <div class="occasions__pin">
-        <div class="occasions__frame">
-        <div class="section-head section-head--center">
-          <span class="eyebrow">What we do</span>
-          <h2 class="display display--section">A bar for every&nbsp;occasion</h2>
-          <p class="section-sub">
-            From black-tie weddings to high-energy festivals, we tailor every detail of your mobile
-            slush bar to match the tone and style of your&nbsp;event.
-          </p>
-        </div>
+          <div class="occasions__frame">
+            <div class="section-head section-head--center">
+              <span class="eyebrow">What we do</span>
+              <h2 class="display display--section">A bar for every&nbsp;occasion</h2>
+              <p class="section-sub">
+                From black-tie weddings to high-energy festivals, we tailor every detail of your mobile
+                slush bar to match the tone and style of your&nbsp;event.
+              </p>
+            </div>
 
-        <!-- the four finishes stand together in the middle, clear of the copy
-             columns below them, so the group reads as one display -->
-        <div class="occasion-bars">
-          <div class="occasion__stage">
-            <img src="assets/bar-rosegold.webp?v=2" alt="Rosé gold Chill & Cheer bar for weddings" width="461" height="663" loading="lazy" />
+            <!-- the four finishes stand together in the middle, clear of the copy
+                 columns below them, so the group reads as one display -->
+            <div class="occasion-bars">
+              <div class="occasion__stage">
+                <img src="assets/bar-rosegold.webp?v=2" alt="Rosé gold Chill & Cheer bar for weddings" width="461" height="663" loading="lazy" />
+              </div>
+              <div class="occasion__stage">
+                <img src="assets/bar-black.webp?v=2" alt="Black sequin Chill & Cheer bar for corporate events" width="461" height="663" loading="lazy" />
+              </div>
+              <div class="occasion__stage">
+                <img
+                  src="assets/bar-silver.webp?v=2" alt="Silver mirrored Chill & Cheer bar for festivals" width="461" height="663" loading="lazy" />
+              </div>
+              <div class="occasion__stage" data-finish="grass">
+                <img src="assets/bar-grass.webp?v=2" alt="Grass Chill & Cheer bar for private parties" width="461" height="663" loading="lazy" />
+              </div>
+            </div>
+
+            <div class="occasion-grid">
+              <article class="occasion">
+                <h3 class="occasion__title">Weddings</h3>
+                <p class="occasion__text">
+                  A signature slush bar that becomes a centerpiece of your reception — elegant
+                  glassware, bespoke flavour pairings, and a team that blends seamlessly into
+                  your&nbsp;celebration.
+                </p>
+              </article>
+
+              <article class="occasion">
+                <h3 class="occasion__title">Corporate&nbsp;Events</h3>
+                <p class="occasion__text">
+                  Brand-activated slush bars for product launches, conferences, and team off-sites.
+                  Custom signage, branded menus, and a polished service team in&nbsp;uniform.
+                </p>
+              </article>
+
+              <article class="occasion">
+                <h3 class="occasion__title">Festivals</h3>
+                <p class="occasion__text">
+                  High-volume slush stations built for crowds. Fast-pour taps, durable setups, and
+                  crowd-pleasing flavours that keep the energy flowing all day&nbsp;long.
+                </p>
+              </article>
+
+              <article class="occasion">
+                <h3 class="occasion__title">Private&nbsp;Parties</h3>
+                <p class="occasion__text">
+                  Intimate gatherings deserve a touch of theatre. From garden parties to milestone
+                  birthdays, we bring a curated slush experience to your&nbsp;doorstep.
+                </p>
+              </article>
+            </div>
           </div>
-          <div class="occasion__stage">
-            <img src="assets/bar-black.webp?v=2" alt="Black sequin Chill & Cheer bar for corporate events" width="461" height="663" loading="lazy" />
-          </div>
-          <div class="occasion__stage">
-            <img src="assets/bar-silver.webp?v=2" alt="Silver mirrored Chill & Cheer bar for festivals" width="461" height="663" loading="lazy" />
-          </div>
-          <div class="occasion__stage" data-finish="grass">
-            <img src="assets/bar-grass.webp?v=2" alt="Grass Chill & Cheer bar for private parties" width="461" height="663" loading="lazy" />
-          </div>
-        </div>
-
-        <div class="occasion-grid">
-          <article class="occasion">
-            <h3 class="occasion__title">Weddings</h3>
-            <p class="occasion__text">
-              A signature slush bar that becomes a centerpiece of your reception — elegant
-              glassware, bespoke flavour pairings, and a team that blends seamlessly into
-              your&nbsp;celebration.
-            </p>
-          </article>
-
-          <article class="occasion">
-            <h3 class="occasion__title">Corporate&nbsp;Events</h3>
-            <p class="occasion__text">
-              Brand-activated slush bars for product launches, conferences, and team off-sites.
-              Custom signage, branded menus, and a polished service team in&nbsp;uniform.
-            </p>
-          </article>
-
-          <article class="occasion">
-            <h3 class="occasion__title">Festivals</h3>
-            <p class="occasion__text">
-              High-volume slush stations built for crowds. Fast-pour taps, durable setups, and
-              crowd-pleasing flavours that keep the energy flowing all day&nbsp;long.
-            </p>
-          </article>
-
-          <article class="occasion">
-            <h3 class="occasion__title">Private&nbsp;Parties</h3>
-            <p class="occasion__text">
-              Intimate gatherings deserve a touch of theatre. From garden parties to milestone
-              birthdays, we bring a curated slush experience to your&nbsp;doorstep.
-            </p>
-          </article>
-        </div>
-        </div>
         </div>
       </section>
 
@@ -413,7 +446,6 @@
                 <span class="swatch__dot" style="--dot: #8C8F8C"></span> Silver
               </button>
             </div>
-
             <div class="collection__copy" id="collectionCopy" aria-live="polite" data-i18n-skip>
               <h3 class="collection__title" id="collectionTitle">The Grass&nbsp;Bar</h3>
               <p class="collection__text" id="collectionText">
@@ -447,7 +479,6 @@
             <span class="eyebrow">Kind words</span>
             <h2 class="display display--section">Loved by our&nbsp;clients</h2>
           </div>
-
           <div class="reviews__card" role="group" tabindex="0" aria-roledescription="carousel" aria-label="Client reviews">
             <svg class="reviews__mark" viewBox="0 0 68 48" aria-hidden="true">
               <path d="M0 48V29C0 12.5 8.2 2.4 24.6 0l2.9 8.6C19 10.4 14.3 15 14.3 22h11.4v26H0Zm39.4 0V29C39.4 12.5 47.6 2.4 64 0l2.9 8.6C58.4 10.4 53.7 15 53.7 22h11.4v26H39.4Z" />
@@ -571,7 +602,6 @@
               businesses and event professionals we love connecting&nbsp;with.
             </p>
           </div>
-
           <ul class="collective__grid">
             <li class="partner">
               <a class="partner__profile" href="https://djseanchi.com/?p=chillandcheer" target="_blank" rel="noopener noreferrer">
@@ -654,7 +684,6 @@
                 </p>
               </div>
             </details>
-
             <details class="faq__item">
               <summary>
                 <span class="faq__q">Do you offer both alcoholic and non-alcoholic&nbsp;options?</span>
@@ -673,7 +702,6 @@
                 </p>
               </div>
             </details>
-
             <details class="faq__item">
               <summary>
                 <span class="faq__q">What areas do you cover?</span>
@@ -784,7 +812,6 @@
                 </p>
               </div>
             </div>
-
             <form class="booking" id="bookingForm" novalidate>
               <div class="booking__grid">
                 <label class="field">
@@ -849,7 +876,8 @@
       <div class="footer__top">
         <div class="footer__brand">
           <img src="assets/logo-cream.png" alt="Chill & Cheer" width="694" height="306" loading="lazy" />
-          <p>Bring the fun, serve the smile.<br />A mobile slush bar for the moments you'll keep.</p>
+          <p>Bring the fun, serve the
+            smile.<br />A mobile slush bar for the moments you'll keep.</p>
           <div class="footer__social">
             <a href="https://instagram.com/chillncheerstation" aria-label="Instagram" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg>
@@ -891,7 +919,6 @@
         <span class="footer__loc">Eastern Ontario · Western Quebec</span>
       </div>
     </footer>
-
     <!-- ============ UNSUBSCRIBE LANDING (?unsubscribe=token) ============ -->
     <div class="unsub" id="unsub" hidden>
       <div class="unsub__card">
@@ -940,7 +967,7 @@
 
     <div class="grain" aria-hidden="true"></div>
 
-    <script src="i18n.js?v=7"></script>
+    <script src="i18n.js?v=8"></script>
     <script src="main.js?v=92"></script>
     <script type="module" src="unsubscribe-page.js?v=2"></script>
   </body>
