@@ -556,8 +556,8 @@ html[lang="en"] .duo__label--crepe {
    picture with the hands is drawn at 120% of the card instead of 150%, so
    the hands are smaller. the right edge of the picture still sits on the
    right edge of the card (margin is padding minus the extra 20%).
-   the "Real Juice Slushy" label is moved down 15px on phones; its arrow is
-   a child of the label, so it moves down with it.
+   the "Real Juice Slushy" label is moved down 15px and right 20px on phones;
+   its arrow is a child of the label, so it moves with it.
    ========================================================================== */
 @media (max-width: 899px) {
   .duo__lower {
@@ -593,5 +593,6 @@ html[lang="en"] .duo__label--crepe {
 
   .duo__label--slush {
     top: calc(0.5% + 15px);
+    left: calc(4% + 20px);
   }
 }
