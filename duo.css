@@ -550,6 +550,10 @@ html[lang="en"] .duo__label--crepe {
    the purple band, and the cream product card sits centred below them.
    the slogan is set smaller so its block is as tall as the paragraph: its
    top and its bottom line up with the copy on the right.
+   the cream card has 10px rounded top corners (was 20px), and the combo
+   picture with the hands is drawn at 120% of the card instead of 150%, so
+   the hands are smaller. the right edge of the picture still sits on the
+   right edge of the card (margin is padding minus the extra 20%).
    ========================================================================== */
 @media (max-width: 899px) {
   .duo__lower {
@@ -571,5 +575,14 @@ html[lang="en"] .duo__label--crepe {
     justify-self: start;
     max-width: 23ch;
     padding: clamp(26px, 5vw, 40px) 0 0;
+  }
+
+  .duo__products {
+    border-radius: 10px 10px 0 0;
+  }
+
+  .duo__combo {
+    width: 120%;
+    margin-left: calc(clamp(4px, 1vw, 10px) - 20%);
   }
 }
