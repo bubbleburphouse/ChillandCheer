@@ -24,7 +24,7 @@
     />
     <link rel="preload" as="image" href="assets/bar-grass.webp?v=2" type="image/webp" fetchpriority="high" />
     <link rel="stylesheet" href="styles.css?v=104" />
-    <link rel="stylesheet" href="duo.css?v=1" />
+    <link rel="stylesheet" href="duo.css?v=2" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -144,24 +144,26 @@
         <span class="duo__band" aria-hidden="true"></span>
         <div class="duo__inner">
           <div class="duo__bar duo__bar--left">
+            <!-- add CNC_SlushyBar.png to the assets folder; until then the grass bar stands in -->
             <img
-              src="assets/bar-grass.webp?v=2"
+              src="assets/CNC_SlushyBar.png"
+              onerror="this.onerror=null;this.src='assets/bar-grass.webp?v=2'"
               alt="The Chill &amp; Cheer mobile slush bar in a grass finish, with a twin-bowl slush machine on a marble counter"
-              width="461"
-              height="663"
+              width="864"
+              height="1248"
               loading="lazy"
               decoding="async"
             />
           </div>
 
           <div class="duo__bar duo__bar--right">
-            <!-- add the mini crepe bar picture at assets/bar-crepe.webp; until then the slush bar stands in -->
+            <!-- add CNC_CrepeBar.png to the assets folder; until then the grass bar stands in -->
             <img
-              src="assets/bar-crepe.webp"
+              src="assets/CNC_CrepeBar.png"
               onerror="this.onerror=null;this.src='assets/bar-grass.webp?v=2'"
               alt="The Chill &amp; Cheer mini crepe rolls bar with a crepe maker and a tray of warm crepe rolls"
-              width="461"
-              height="663"
+              width="864"
+              height="1248"
               loading="lazy"
               decoding="async"
             />
