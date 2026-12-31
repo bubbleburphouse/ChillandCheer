@@ -38,9 +38,9 @@
     /* hero */
     "NEW mini crepe rolls bar": "NOUVEAU bar à mini-crêpes roulées",
     "Good": "De bons",
-    "Times,": "moments,",
-    "Taken Care": "pris en",
-    "Of.": "charge.",
+    "Times": "moments",
+    "Taken": "pris",
+    "Care Of.": "en charge.",
 
     /* why us */
     "Why Chill & Cheer": "Pourquoi Chill & Cheer",
