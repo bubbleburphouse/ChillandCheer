@@ -415,6 +415,7 @@ background: var(--cream);
 .duo__label--slush .duo__label-arrow {
   left: calc(102% - 15px);
   top: calc(0.5% - 0px);
+  bottom: calc(0.5% - 5px);
   transform: rotate(55deg);
 }
 
