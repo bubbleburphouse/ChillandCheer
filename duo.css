@@ -18,10 +18,18 @@
   overflow: clip;
 }
 
+/* layer order inside the section (no stacking context on the two rows, so the
+   bars can paint in front of the cream column while the column stays in front
+   of the purple band):
+   0  purple band
+   1  cream column above the card
+   2  bars, slogan, copy
+   3  cream card
+   4  wavy cream tear */
+
 /* ---------- bars row ---------- */
 .duo__stage {
   position: relative;
-  z-index: 1;
   max-width: var(--container);
   margin: 0 auto;
   padding: 0 var(--gutter);
@@ -48,7 +56,7 @@
 
 .duo__bar {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   display: flex;
   align-items: flex-end;
 }
@@ -74,7 +82,6 @@
 /* ---------- lower row: slogan | products card | copy ---------- */
 .duo__lower {
   position: relative;
-  z-index: 2;
   max-width: var(--container);
   margin: 0 auto;
   padding: 0 var(--gutter);
@@ -92,6 +99,8 @@
    and the period hang outside the right edge so they do not shift D, S or F */
 .duo__title {
   grid-area: title;
+  position: relative;
+  z-index: 2;
   justify-self: start;
   display: block;
   width: max-content;
@@ -205,6 +214,8 @@
 
 .duo__copy {
   grid-area: copy;
+  position: relative;
+  z-index: 2;
   max-width: 23ch;
   padding: clamp(22px, 4vw, 30px) 0 clamp(46px, 8vw, 70px);
   font-size: clamp(1rem, 2.35vw, 1.6rem);
@@ -222,7 +233,7 @@
   left: 0;
   right: 0;
   bottom: -1px;
-  z-index: 3;
+  z-index: 4;
   height: clamp(24px, 3vw, 40px);
   pointer-events: none;
 }
@@ -236,9 +247,10 @@
 @media (min-width: 900px) {
   .duo {
     --duo-bar-w: clamp(220px, 32vw, 430px);
-    /* the gap is only a little wider than the cream column, so the bars sit
-       close to the centre and still leave room for the column between them */
-    --duo-gap: calc(var(--duo-card-w) + clamp(10px, 1vw, 18px));
+    /* a tight gap between the bars. the cream column above the card is wider
+       than this gap, so the inner edges of the carts tuck in front of the
+       column and the bars sit close to the centre */
+    --duo-gap: clamp(96px, 11vw, 170px);
     --duo-card-w: clamp(170px, 19vw, 260px);
   }
 
@@ -259,8 +271,8 @@
   }
 
   /* the cream column runs up from the card to the cream top, so the purple
-     band stops at the column on both sides. the column is narrower than the
-     gap between the bars, so it never crosses a bar */
+     band stops at the column on both sides. it sits behind the bars, so the
+     bars can overlap its edges */
   .duo__products::before {
     content: "";
     position: absolute;
@@ -269,6 +281,7 @@
     bottom: 100%;
     height: 100vh;
     background: var(--cream);
+    z-index: 1;
   }
 
   .duo__title {
