@@ -8,8 +8,7 @@
 <meta name="theme-color" content="#FFF9E7" />
 <link rel="icon" href="assets/favicon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect"
-href="https://fonts.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css?v=104" />
 <link rel="stylesheet" href="duo.css?v=10" />
@@ -20,6 +19,10 @@ href="https://fonts.gstatic.com" crossorigin />
 .blogpost__head .eyebrow{color:var(--pink-deep)}
 .blogpost__title{font-family:var(--font-display);font-weight:500;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.06;letter-spacing:-.02em;color:var(--brown);margin:14px 0 16px}
 .blogpost__lede{font-family:var(--font-sans);font-size:clamp(1rem,1.4vw,1.14rem);line-height:1.65;color:var(--brown-80)}
+.blogpost__figure{margin:0 0 clamp(24px,3vw,36px);border-radius:20px;overflow:hidden;background:var(--cream-2);box-shadow:inset 0 0 0 1px var(--brown-10)}
+.blogpost__figure img{display:block;width:100%;height:auto}
+.blogpost__credit{margin:8px 0 0;font-family:var(--font-sans);font-size:.72rem;line-height:1.5;color:var(--brown-60)}
+.blogpost__credit a{color:var(--pink-deep);text-decoration:underline}
 .blogpost__body{font-family:var(--font-sans);color:var(--brown-80)}
 .blogpost__body p{font-size:1rem;line-height:1.75;margin:0 0 1.15em}
 .blogpost__body h2{font-family:var(--font-display);font-weight:500;font-size:clamp(1.4rem,2.3vw,1.9rem);line-height:1.15;letter-spacing:-.01em;color:var(--brown);margin:1.9em 0 .55em}
@@ -27,26 +30,18 @@ href="https://fonts.gstatic.com" crossorigin />
 .blogpost__body li{font-size:1rem;line-height:1.7;margin-bottom:.45em}
 .blogpost__body li::marker{color:var(--pink)}
 .blogpost__body a{color:var(--pink-deep);text-decoration:underline}
-.blog-cta{margin:clamp(30px,4vw,46px) 0
-24px;padding:clamp(24px,3.4vw,36px);background:var(--cream-2);border-radius:20px;box-shadow:inset 0 0 0 1px var(--brown-10)}
+.blog-cta{margin:clamp(30px,4vw,46px) 0 24px;padding:clamp(24px,3.4vw,36px);background:var(--cream-2);border-radius:20px;box-shadow:inset 0 0 0 1px var(--brown-10)}
 .blog-cta h2{margin:0 0 10px;font-family:var(--font-display);font-weight:500;font-size:clamp(1.4rem,2.3vw,1.8rem);line-height:1.15;color:var(--brown)}
-.blog-cta p{font-family:var(--font-sans);font-size:.95rem;line-height:1.
-7;color:var(--brown-80);margin:0 0 20px}
+.blog-cta p{font-family:var(--font-sans);font-size:.95rem;line-height:1.7;color:var(--brown-80);margin:0 0 20px}
+.blog-cta .btn--pink{color:#fff9e7}
 .blog-sources{margin:clamp(26px,3vw,38px) 0 0;padding-top:20px;border-top:1px solid var(--brown-10);font-family:var(--font-sans);font-size:.82rem;line-height:1.65;color:var(--brown-60)}
 .blog-sources a{color:var(--pink-deep);text-decoration:underline}
 .blog-back{margin:28px 0 0}
-.blog-cta .btn--pink{color:#fff9e7}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header" id="siteHeader"><div class="site-header__inner"><a class="brand" href="index.html" aria-label="Chill and Cheer — home"><picture><source srcset="assets/logo.webp" type="image/webp" /><img
-src="assets/logo-480.png" alt="Chill & Cheer" width="480" height="108" decoding="async" /></picture></a><nav class="nav" id="primaryNav" aria-label="Primary"><a href="index.html#why-us">Why Us</a><a href="index.html#services">Services</a><a href="packages.html">Packages</a><a href="index.html#gallery">Gallery</a><a href="index.html#reviews">Reviews</a><a
-href="index.html#faq">FAQ</a><a href="blogs.html" class="is-current" aria-current="page">Blogs</a><a
-href="index.html#contact">Contact</a></nav><div class="site-header__actions"><div class="lang" role="group" aria-label="Language"><button class="lang__btn is-active" type="button" data-lang="en" aria-pressed="true">EN</button><button class="lang__btn" type="button" data-lang="fr" aria-pressed="false">FR</button></div><a class="header-social"
-href="https://instagram.com/chillncheerstation" aria-label="Chill &amp; Cheer on Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5"
-cy="6.5" r="1" fill="currentColor" stroke="none" /></svg></a><a class="btn btn--pink btn--sm"
-href="index.html#contact">Book Your Bar<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg></a><button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu"><span></span><span></span></button></div></div></header>
+<header class="site-header" id="siteHeader"><div class="site-header__inner"><a class="brand" href="index.html" aria-label="Chill and Cheer — home"><picture><source srcset="assets/logo.webp" type="image/webp" /><img src="assets/logo-480.png" alt="Chill & Cheer" width="480" height="108" decoding="async" /></picture></a><nav class="nav" id="primaryNav" aria-label="Primary"><a href="index.html#why-us">Why Us</a><a href="index.html#services">Services</a><a href="packages.html">Packages</a><a href="index.html#gallery">Gallery</a><a href="index.html#reviews">Reviews</a><a href="index.html#faq">FAQ</a><a href="blogs.html" class="is-current" aria-current="page">Blogs</a><a href="index.html#contact">Contact</a></nav><div class="site-header__actions"><div class="lang" role="group" aria-label="Language"><button class="lang__btn is-active" type="button" data-lang="en" aria-pressed="true">EN</button><button class="lang__btn" type="button" data-lang="fr" aria-pressed="false">FR</button></div><a class="header-social" href="https://instagram.com/chillncheerstation" aria-label="Chill &amp; Cheer on Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg></a><a class="btn btn--pink btn--sm" href="index.html#contact">Book Your Bar<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg></a><button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu"><span></span><span></span></button></div></div></header>
 <main id="main">
 <article class="blogpost">
 <div class="blogpost__inner">
@@ -55,24 +50,24 @@ href="index.html#contact">Book Your Bar<svg viewBox="0 0 24 24" aria-hidden="tru
 <h1 class="blogpost__title">Festival food and drink planning: keep the crowd cool and fed</h1>
 <p class="blogpost__lede">Festival crowds get hot, hungry and tired. A simple plan keeps them happy and keeps your lines moving.</p>
 </header>
+<figure class="blogpost__figure">
+<img src="https://pixabay.com/get/g7003fde3c694d8bff39d3a1d0571023089339d6fb9865de7b175e911bb055bf472b16a7dc6c76e6894991eeb5ff95723_1920.jpg?longlived=" alt="Crowd with raised hands at an outdoor festival" loading="lazy" decoding="async" />
+<p class="blogpost__credit">Photo: <a href="https://pixabay.com/photos/confetti-concert-people-crowd-2571539/" target="_blank" rel="noopener">StockSnap on Pixabay</a></p>
+</figure>
 <div class="blogpost__body">
 <p>A festival has many moving parts. Food, drinks, queues, weather and waste all need a plan. Get these right and guests stay longer, spend more and come back next year.</p>
 <h2>1. Watch the weather</h2>
-<p>Check the forecast for the whole event. Plan for heat first. Add shade, water and cool drinks.
-Then plan for rain and wind. Make sure tents, signs and banners can handle a gust. Tell your team who makes the call if the weather turns bad.</p>
+<p>Check the forecast for the whole event. Plan for heat first. Add shade, water and cool drinks. Then plan for rain and wind. Make sure tents, signs and banners can handle a gust. Tell your team who makes the call if the weather turns bad.</p>
 <h2>2. Put water first</h2>
-<p>Guests need water before they need anything else. Set up a free water point. Tell guests where it is with clear signs. Keep it filled all day.
-On a hot day, this one step keeps people safe and calm.</p>
+<p>Guests need water before they need anything else. Set up a free water point. Tell guests where it is with clear signs. Keep it filled all day. On a hot day, this one step keeps people safe and calm.</p>
 <h2>3. Keep the menu short and fast</h2>
 <p>A long menu slows the line. Pick a few items that are quick to make and easy to hold. Slush in a cup and mini crêpe rolls are good choices. They are easy to serve, easy to carry and easy to eat while walking.</p>
 <h2>4. Design for queues</h2>
 <p>Look at how guests will line up. Keep the line away from walkways and exits. Use a big menu board with clear prices. Show the allergy list. Take card and phone payments. Have cups ready before the rush. A fast line makes guests more likely to buy again.</p>
 <h2>5. Serve drinks that cool people down</h2>
-<p>Slush is a perfect festival drink.
-It is cold, it is fun and it comes in real fruit flavours. Serve it zero-alcohol by default. Guests of all ages can enjoy it, and no one feels left out. Add a garnish to make it look special.</p>
+<p>Slush is a perfect festival drink. It is cold, it is fun and it comes in real fruit flavours. Serve it zero-alcohol by default. Guests of all ages can enjoy it, and no one feels left out. Add a garnish to make it look special.</p>
 <h2>6. Plan for bins and cleaning</h2>
-<p>Set up bins next to every food stand. Mark recycling clearly. Clear tables and bins often during the day.
-Plan who cleans the area at the end. A clean site feels better and keeps guests around.</p>
+<p>Set up bins next to every food stand. Mark recycling clearly. Clear tables and bins often during the day. Plan who cleans the area at the end. A clean site feels better and keeps guests around.</p>
 <h2>7. Keep food safe</h2>
 <p>Check local food safety rules before the event. Keep cold food cold and hot food hot. Use gloves and clean tools. Keep a temperature log. Write down who is trained. A simple plan protects your guests and your business.</p>
 <h2>Quick checklist</h2>
@@ -90,21 +85,13 @@ Plan who cleans the area at the end. A clean site feels better and keeps guests 
 <p>Chill &amp; Cheer brings a premium slush bar and mini crêpe rolls bar to festivals and community events. Every drink is zero-alcohol by default. See our packages for festivals.</p>
 <a class="btn btn--pink" href="packages.html">See our packages<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg></a>
 </div>
-<p class="blog-sources"><strong>Where we learned this:</strong> GOV.UK heat health advice (<a href="https://www.gov.uk" target="_blank"
-rel="noopener">gov.uk</a>); City of Boroondara event food safety (<a href="https://www.boroondara.vic.gov.au" target="_blank" rel="noopener">boroondara.vic.gov.au</a>); NSW Health healthy events advice (<a href="https://www.nsw.gov.au" target="_blank" rel="noopener">nsw.gov.au</a>).</p>
-<p class="blog-back"><a class="btn btn--ghost"
-href="blogs.html">Back to all blogs</a></p>
+<p class="blog-sources"><strong>Where we learned this:</strong> GOV.UK heat health advice (<a href="https://www.gov.uk" target="_blank" rel="noopener">gov.uk</a>); City of Boroondara event food safety (<a href="https://www.boroondara.vic.gov.au" target="_blank" rel="noopener">boroondara.vic.gov.au</a>); NSW Health healthy events advice (<a href="https://www.nsw.gov.au" target="_blank" rel="noopener">nsw.gov.au</a>).</p>
+<p class="blog-back"><a class="btn btn--ghost" href="blogs.html">Back to all blogs</a></p>
 </div>
 </div>
 </article>
 </main>
-<footer class="footer"><div class="footer__top"><div class="footer__brand"><img src="assets/logo-cream.png" alt="Chill & Cheer" width="694" height="306" loading="lazy" /><p>Good times, taken care of.<br />Great food, good drinks, and one less thing for you to worry
-about.</p><div class="footer__social"><a href="https://instagram.com/chillncheerstation" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5"
-cy="6.5" r="1" fill="currentColor" stroke="none" /></svg></a><a
-href="https://facebook.com/chillncheerstation" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9h3V6h-3a4 4 0 0 0-4 4v2H8v3h2v6h3v-6h3l1-3h-4v-2a1 1 0 0 1 1-1Z" /></svg></a></div></div><nav class="footer__col" aria-label="Explore"><h4>Explore</h4><a href="index.html#services">Services</a><a
-href="packages.html">Packages</a><a href="index.html#gallery">Gallery</a><a href="index.html#reviews">Reviews</a><a href="index.html#faq">FAQ</a></nav><nav class="footer__col" aria-label="Events"><h4>Events</h4><a href="index.html#services">Weddings</a><a href="index.html#services">Corporate</a><a href="index.html#services">Festivals</a><a
-href="index.html#services">Private Parties</a></nav><div class="footer__col"><h4>Company</h4><a href="index.html#why-us">Why Us</a><a href="index.html#contact">Contact</a><a href="mailto:chillandcheerstation@gmail.com">Email us</a><a href="tel:+16133667811">613.366.7811</a></div></div><div class="footer__bottom"><span>© 2026 Chill &amp; Cheer Station.
-All rights reserved.</span><span class="footer__loc">Eastern Ontario · Western Quebec</span></div></footer>
+<footer class="footer"><div class="footer__top"><div class="footer__brand"><img src="assets/logo-cream.png" alt="Chill & Cheer" width="694" height="306" loading="lazy" /><p>Good times, taken care of.<br />Great food, good drinks, and one less thing for you to worry about.</p><div class="footer__social"><a href="https://instagram.com/chillncheerstation" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg></a><a href="https://facebook.com/chillncheerstation" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9h3V6h-3a4 4 0 0 0-4 4v2H8v3h2v6h3v-6h3l1-3h-4v-2a1 1 0 0 1 1-1Z" /></svg></a></div></div><nav class="footer__col" aria-label="Explore"><h4>Explore</h4><a href="index.html#services">Services</a><a href="packages.html">Packages</a><a href="index.html#gallery">Gallery</a><a href="index.html#reviews">Reviews</a><a href="index.html#faq">FAQ</a></nav><nav class="footer__col" aria-label="Events"><h4>Events</h4><a href="index.html#services">Weddings</a><a href="index.html#services">Corporate</a><a href="index.html#services">Festivals</a><a href="index.html#services">Private Parties</a></nav><div class="footer__col"><h4>Company</h4><a href="index.html#why-us">Why Us</a><a href="index.html#contact">Contact</a><a href="mailto:chillandcheerstation@gmail.com">Email us</a><a href="tel:+16133667811">613.366.7811</a></div></div><div class="footer__bottom"><span>© 2026 Chill &amp; Cheer Station. All rights reserved.</span><span class="footer__loc">Eastern Ontario · Western Quebec</span></div></footer>
 <script src="i18n.js?v=10"></script>
 <script>
 (function () {
@@ -112,7 +99,7 @@ All rights reserved.</span><span class="footer__loc">Eastern Ontario · Western 
   var btn = document.getElementById("navToggle");
   if (!nav || !btn) return;
   function set(open) {
-nav.classList.toggle("is-open", open);
+    nav.classList.toggle("is-open", open);
     btn.setAttribute("aria-expanded", String(open));
     btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
   }
@@ -121,7 +108,7 @@ nav.classList.toggle("is-open", open);
   });
   nav.addEventListener("click", function (e) {
     if (e.target.closest("a")) set(false);
-});
+  });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && nav.classList.contains("is-open")) {
       set(false);
